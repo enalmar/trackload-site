@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trackload: AI coaching for strength training, with your LLM</title>
-<meta name="description" content="AI coaching for strength training, from the LLM you already use. Trackload writes your program in a plain-text plan language any AI can read and write, so Claude, ChatGPT or Gemini can create, change and tune it from your iPhone or the Trackload folder on your Mac. You approve every change.">
+<title>Trackload: strength training programs written by your AI</title>
+<meta name="description" content="AI coaching for strength training from the LLM you already use. Claude, ChatGPT or Gemini write and tune your program on iPhone; you approve every change.">
+<meta name="apple-itunes-app" content="app-id=6799491191">
 <link rel="canonical" href="https://trackload.enalmar.uk/">
 <meta property="og:title" content="Trackload">
 <meta property="og:description" content="AI coaching for strength training, from the LLM you already use. Every change shown before it applies.">
@@ -17,11 +18,27 @@
 <link rel="icon" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication",
- "name":"Trackload","operatingSystem":"iOS 18.0 or later",
- "applicationCategory":"HealthApplication",
- "downloadUrl":"https://apps.apple.com/app/trackload-lifting-tracker/id6799491191",
- "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "Trackload",
+ "operatingSystem": "iOS 18.0 or later",
+ "applicationCategory": "HealthApplication",
+ "downloadUrl": "https://apps.apple.com/app/trackload-lifting-tracker/id6799491191",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "url": "https://trackload.enalmar.uk/",
+ "description": "AI coaching for strength training from the LLM you already use. Claude, ChatGPT or Gemini write and tune your program on iPhone; you approve every change.",
+ "image": "https://trackload.enalmar.uk/assets/og.png",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Enalmar",
+  "url": "https://enalmar.uk/"
+ }
+}
 </script>
 <style>
 /* ---- Tokens ----
@@ -465,7 +482,7 @@ section { padding: clamp(72px, 11vw, 150px) 0; }
 
 footer { padding: 30px 0 56px; color: var(--muted); font-size: 15px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 28px; justify-content: space-between; }
-footer nav { display: flex; gap: 24px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -831,6 +848,8 @@ day "Full body"
   <div class="wrap">
     <nav aria-label="Footer">
       <a href="support.html">Support</a>
+      <a href="ai-strength-program.html">AI strength programs</a>
+      <a href="https://enalmar.uk/">More apps by en·al·mar</a>
       <a href="privacy.html">Privacy</a>
     </nav>
     <p>© 2026 enalmar.uk</p>

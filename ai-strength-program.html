@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to get a strength program from ChatGPT or Claude that you can actually follow</title>
+<meta name="description" content="What to tell ChatGPT, Claude or Gemini to get a useful strength training program, how to handle progression, and how to run the plan from an app instead of a chat.">
+<link rel="canonical" href="https://trackload.enalmar.uk/ai-strength-program.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Trackload">
+<meta property="og:url" content="https://trackload.enalmar.uk/ai-strength-program.html">
+<meta property="og:title" content="How to get a strength program from ChatGPT or Claude that you can actually follow">
+<meta property="og:description" content="What to tell ChatGPT, Claude or Gemini to get a useful strength training program, how to handle progression, and how to run the plan from an app instead of a chat.">
+<meta property="og:image" content="https://trackload.enalmar.uk/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to get a strength program from ChatGPT or Claude that you can actually follow", "description": "What to tell ChatGPT, Claude or Gemini to get a useful strength training program, how to handle progression, and how to run the plan from an app instead of a chat.", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "mainEntityOfPage": "https://trackload.enalmar.uk/ai-strength-program.html", "image": "https://trackload.enalmar.uk/assets/og.png", "author": {"@type": "Organization", "name": "Enalmar", "url": "https://enalmar.uk/"}, "about": {"@type": "SoftwareApplication", "name": "Trackload", "url": "https://trackload.enalmar.uk/"}}</script>
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<style>
+/* The landing page's tokens: the app's Teal palette, light and dark. */
+:root {
+  --ground: #F2F2F7;
+  --card: #FFFFFF;
+  --ink: #000000;
+  --muted: #5B5B60;
+  --hairline: rgba(60, 60, 67, 0.16);
+  --tint: #0A7285;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 10px 28px rgba(0, 0, 0, 0.07);
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
+  --display: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  --gutter: clamp(16px, 5vw, 40px);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #000000;
+    --card: #1C1C1E;
+    --ink: #FFFFFF;
+    --muted: #A1A1A8;
+    --hairline: rgba(235, 235, 245, 0.16);
+    --tint: #40C8E0;
+    --shadow: 0 0 0 1px rgba(255, 255, 255, 0.06);
+  }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--ground); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--tint); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--tint); outline-offset: 3px; border-radius: 4px; }
+code { font-family: var(--mono); font-size: 0.9em; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 var(--gutter); }
+header.wrap { padding-top: 40px; padding-bottom: 8px; }
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 600;
+}
+.back img { width: 28px; height: 28px; border-radius: 7px; display: block; }
+h1 {
+  font-family: var(--display);
+  font-size: clamp(38px, 6vw, 56px);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  margin: 40px 0 16px;
+}
+h2 {
+  font-family: var(--display);
+  font-size: 26px;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 56px 0 16px;
+}
+p { margin: 0 0 14px; }
+.lede { font-size: 19px; color: var(--muted); }
+main { padding-bottom: 72px; }
+
+/* Questions as an inset grouped list, like Settings: one card per topic,
+   each question opening in place. */
+.group {
+  background: var(--card);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+details + details { border-top: 1px solid var(--hairline); }
+summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 16px 48px 16px 20px;
+  font-weight: 600;
+  position: relative;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after {
+  content: "";
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--muted);
+  border-bottom: 2px solid var(--muted);
+  transform: translateY(-70%) rotate(45deg);
+  transition: transform 160ms ease;
+}
+details[open] summary::after { transform: translateY(-30%) rotate(225deg); }
+details > div { padding: 0 20px 18px; color: var(--muted); }
+details > div p:last-child { margin-bottom: 0; }
+
+ul.limits { padding-left: 20px; color: var(--muted); }
+ul.limits li { margin-bottom: 8px; }
+
+footer {
+  border-top: 1px solid var(--hairline);
+  padding: 28px 0 56px;
+  color: var(--muted);
+  font-size: 15px;
+}
+footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 28px; justify-content: space-between; }
+footer nav { display: flex; gap: 24px; }
+footer p { margin: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <a class="back" href="./"><img src="assets/icon.png" alt="" width="28" height="28">Trackload</a>
+</header>
+
+<main class="wrap">
+<h1>How to get a strength program from ChatGPT or Claude that you can actually follow</h1>
+<p class="lede">Any chat assistant will write you a program. The hard part comes in week three, when a lift stalls and the plan is buried in a conversation.</p>
+<h2>What to tell the AI</h2>
+<ul><li>How many days you can train, and for how long</li><li>What you want: strength, muscle, or both</li><li>Your equipment</li><li>Your current working weights for the main lifts</li><li>Anything that hurts</li></ul>
+<h2>Ask for rules, not just numbers</h2>
+<p>A list of weights is out of date the first time you miss a rep. Ask for the rule behind it: how much to add when you hit the target, what to do when you miss, and when to deload. A simple one is to add 2.5 kg a session and take 10% off after three misses in a row.</p>
+<h2>Give it your history when you ask for changes</h2>
+<p>“My squat has stalled” gets a general answer. The same question with your last four weeks of sets gets a useful one.</p>
+<h2>Running it with Trackload</h2>
+<p><a href="./">Trackload</a> is an iPhone app built around this. Copy for LLM puts your program, current weights, last four weeks and the plan format on the clipboard.</p>
+<ol><li>Paste it into ChatGPT, Claude or Gemini and say what you want.</li><li>Copy the whole reply and tap Paste reply.</li><li>Read the list of changes and apply it, or discard it.</li></ol>
+<p>From then on the app works out every next weight from the program’s rules. Sessions you have logged are never changed, and Trackload makes no AI calls of its own.</p>
+<h2>What it is not for</h2>
+<p>Trackload is for strength training. There is no cardio, no iPad layout and no Apple Watch app.</p>
+<h2>Get Trackload</h2>
+<p>The app is free, with twelve programs and five AI changes included. Unlimited changes are one purchase, not a subscription. <a href="https://apps.apple.com/app/trackload-lifting-tracker/id6799491191">Download it on the App Store</a>, or <a href="./">see how it works</a>.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="./">Home</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <p>© 2026 enalmar.uk</p>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6c02801f1341436888f7d3deb16f5585"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
